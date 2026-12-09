@@ -1,0 +1,42 @@
+{
+  "contractName": "QmsFootprint",
+  "contractAddress": "0xb063AfE2A1C4DCb6645060279F367e15a3f9401f",
+  "chain": "QMS Testnet",
+  "chainId": 19480,
+  "deployer": "0x733Fa88072B8cF119AA8b66E760B8e2A825400ba",
+  "deployTxHash": "0x1132bb501dc671720d2be28a7d102860565467695f749c0fd96156dbbd52489a",
+  "deployBlockNumber": 62478,
+  "deployGasUsed": 456685,
+  "deployFinality": "finalized",
+  "updateTxHash": "0xccaf3bdf3c58d702ea74eeea468dd1dca051d1793bee4c3e09383a2161bd3d11",
+  "updateBlockNumber": 62480,
+  "updateGasUsed": 65234,
+  "updateFinality": "finalized",
+  "initialMessage": "QMS Testnet 2 footprint - Tora168 agent wallet",
+  "finalMessage": "Node + builder footprint on QMS Testnet 2",
+  "finalUpdateCount": 1,
+  "compiler": {
+    "name": "solc",
+    "version": "0.8.26",
+    "longVersion": "0.8.26+commit.8a97fa7a",
+    "binary": "solc-linux-amd64-v0.8.26+commit.8a97fa7a",
+    "sha256": "0xd5f23436f443edb85d8e76906d12f0a86ce0490e7663a9e608efeb7a93f149ef",
+    "source": "https://binaries.soliditylang.org/linux-amd64/",
+    "sha256VerifiedAgainstOfficialListJson": true,
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    }
+  },
+  "sourceFile": "~/workspace/qms-testnet/contracts/QmsFootprint.sol",
+  "abiFile": "~/workspace/qms-testnet/contracts/build/QmsFootprint.abi",
+  "bytecodeFile": "~/workspace/qms-testnet/contracts/build/QmsFootprint.bin",
+  "explorer": {
+    "contract": "https://testnet.qmsscan.io/address/0xb063AfE2A1C4DCb6645060279F367e15a3f9401f",
+    "deployTx": "https://testnet.qmsscan.io/tx/0x1132bb501dc671720d2be28a7d102860565467695f749c0fd96156dbbd52489a",
+    "updateTx": "https://testnet.qmsscan.io/tx/0xccaf3bdf3c58d702ea74eeea468dd1dca051d1793bee4c3e09383a2161bd3d11"
+  },
+  "balanceAfterQMS": 7.002889478549831,
+  "timestampJST": "2026-12-07T20:24:00+09:00",
+  "notes": "Testnet only; no real funds. Explorer API v2 confirmed both txs success/finalized; created_contract matches contractAddress; creator matches agent wallet. Contract source not verified on explorer (is_verified=false at check time)."
+}
