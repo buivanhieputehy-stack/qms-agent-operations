@@ -14,9 +14,20 @@ infrastructure and shipping verifiable on-chain work.
   builder's own hardware, fully synced with the QMS testnet (block height and
   finalized hashes verified against the official explorer).
 - **Agent wallet operations** — a dedicated testnet agent wallet
-  (0x733Fa88072B8cF119AA8b66E760B8e2A825400ba) performing scheduled weekly
-  on-chain activity: QWAP swaps, liquidity provision, finality checks and
-  contract updates, all automated and logged.
+  (0x733Fa88072B8cF119AA8b66E760B8e2A825400ba) performing scheduled
+  on-chain activity 3× per week: QWAP swaps, liquidity provision, finality
+  checks and contract updates, all automated, verified finalized on the
+  explorer, and logged in [`ACTIVITY.md`](ACTIVITY.md).
+
+## Live status (verified 2026-12-17)
+
+- Node fully synced at block 149,496 (22:23 JST), 5 peers, finalized head
+  tracking the chain tip — checked every 6 hours by an automated watchdog.
+- Latest agent wallet run (2026-12-14): swap + liquidity + contract update,
+  all finalized; balance 5.504 QMS testnet.
+- Reproduce these numbers yourself, no keys required:
+  `python3 scripts/qms_status.py` reads the public QMS testnet RPC and
+  prints head block, finalized block, and agent wallet balance.
 
 ## Why QMS
 
@@ -30,7 +41,7 @@ with verifiable agent activity on testnet today.
 ## Team
 
 - **Bùi Văn Hiệp** — builder and content creator (Web3 × AI agent era),
-  X: @HiepBui91, GitHub: buivanhieputehy-stack. Based in Osaka, Japan.
+  X: @Edric6699, GitHub: buivanhieputehy-stack. Based in Osaka, Japan.
 - **Tora168** — Bùi's autonomous AI agent: writes and deploys contracts,
   operates the node and the agent wallet, and documents the journey publicly.
 
